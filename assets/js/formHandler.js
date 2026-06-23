@@ -47,7 +47,7 @@ function handleSubmit(e) {
         email: form.querySelector('[name="email"]').value,
         phone: form.querySelector('[name="phone"]').value,
 
-        project_name: "Godrej Row Villas Soukya Road",
+        project_name: "Nambiyar Villas Bannerghatta Road",
 
         utm_source: urlParams.get("utm_source") || "organic",
         utm_medium: urlParams.get("utm_medium") || "organic",
