@@ -67,7 +67,7 @@ function handleSubmit(e) {
             console.log(formData, "form data");
             form.reset();
 
-            window.location.href = "https://www.nambiarvillabannerghattaroad.com/nambiar-villas/thankyou.html";
+            window.location.href = "/thank-you.html";
         })
         .catch((error) => {
 
