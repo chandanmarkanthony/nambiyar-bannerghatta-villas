@@ -67,7 +67,7 @@ function handleSubmit(e) {
             console.log(formData, "form data");
             form.reset();
 
-            window.location.href = "/thank-you.html";
+            window.location.href = "/thankyou.html";
         })
         .catch((error) => {
 
