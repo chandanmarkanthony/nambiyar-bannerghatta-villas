@@ -10,30 +10,14 @@
 
   <url>
     <loc>https://www.nambiarvillabannerghattaroad.com/contact-us.html</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.nambiarvillabannerghattaroad.com/privacy-policy.html</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://www.nambiarvillabannerghattaroad.com/terms-and-conditions.html</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://www.nambiarvillabannerghattaroad.com/thankyou.html</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.1</priority>
   </url>
 
 </urlset>
