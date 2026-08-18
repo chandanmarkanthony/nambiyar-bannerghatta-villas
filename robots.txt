@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: 
 Disallow: /cgi-bin/
-Sitemap: https://nambiarvillabannerghattaroad.com/sitemap.xml
+
+Sitemap: https://www.nambiarvillabannerghattaroad.com/sitemap.xml
